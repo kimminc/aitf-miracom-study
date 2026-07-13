@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Hermes 다음의 단계 — 개인 AI 운영체계</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="console-frame">
+  <div class="topbar">
+    <div><span class="dot"></span><span class="brand">HERMES OPS CONSOLE</span> · Personal AI Operating System</div>
+    <div id="slide-counter">1 / 12</div>
+  </div>
+
+  <div class="slide-viewport">
+
+    <!-- 1. 타이틀 -->
+    <section class="slide">
+      <div class="eyebrow">Knowledge Map · 발표자료</div>
+      <h1>Hermes 다음의 단계<br><span class="accent">개인 AI 운영체계</span> 만들기</h1>
+      <p class="lead">또깡이 · 또롱이 · 토미, Personal Wiki, Codex · Claude Code를 연결해서<br>
+      단순한 챗봇을 넘어선 나만의 AI 운영 레이어를 설계한다.</p>
+      <div class="flow">
+        <span class="tag role-gom">또깡이 · 기획/운영</span>
+        <span class="tag role-ttorong">또롱이 · 개발/자동화</span>
+        <span class="tag role-tomi">토미 · 조사/콘텐츠</span>
+        <span class="tag role-wiki">Personal Wiki · 공용 기억</span>
+        <span class="tag role-approve">승인 · 검증</span>
+      </div>
+    </section>
+
+    <!-- 2. Hermes 사용자의 다음 질문 -->
+    <section class="slide">
+      <div class="eyebrow">Section 01</div>
+      <h2>Hermes 사용자의 다음 질문</h2>
+      <p class="lead">챗봇처럼 "질문하고 답 받기"는 이미 익숙해졌다. 다음 질문은 이것이다.</p>
+      <ul class="badge-list">
+        <li><b>여러 개의 에이전트</b>를 어떻게 역할별로 나눠서 부릴 것인가?</li>
+        <li>대화가 끝나면 사라지는 기억을 어떻게 <b>장기 지식</b>으로 남길 것인가?</li>
+        <li>가벼운 작업과 <b>깊은 코드 작업</b>을 어떻게 구분해서 위임할 것인가?</li>
+        <li>자동으로 실행해도 되는 일과 <b>승인이 필요한 일</b>의 경계는 어디인가?</li>
+      </ul>
+    </section>
+
+    <!-- 3. AI 사용 변화 -->
+    <section class="slide">
+      <div class="eyebrow">Section 02</div>
+      <h2>AI 사용의 변화: 도구에서 운영체계로</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>이전 단계 — 단일 챗봇</h3>
+          <p>하나의 창에서 질문·답변. 세션이 끝나면 맥락이 사라짐. 매번 배경 설명을 반복.</p>
+        </div>
+        <div class="card ttorong">
+          <h3>다음 단계 — 개인 AI 운영체계</h3>
+          <p>여러 프로필/에이전트가 역할을 나눠 맡고, 공용 기억(Wiki)을 공유하며, 승인 체계로 안전하게 실행한다.</p>
+        </div>
+      </div>
+      <p class="small-note">핵심 전환: "질문에 답하는 AI" → "내 업무를 라우팅·기억·검증하는 AI 운영 레이어"</p>
+    </section>
+
+    <!-- 4. 또깡이·또롱이·토미 조직 -->
+    <section class="slide">
+      <div class="eyebrow">Section 03</div>
+      <h2>조직도: 또깡이 · 또롱이 · 토미</h2>
+      <div class="grid cols-3">
+        <div class="card gom">
+          <span class="tag role-gom">또깡이</span>
+          <h3>기획 · 운영 · UX</h3>
+          <p>일정, 아이디어 정리, 의사결정 보조, 전체 그림을 조율하는 총괄 역할.</p>
+        </div>
+        <div class="card ttorong">
+          <span class="tag role-ttorong">또롱이</span>
+          <h3>개발 · 자동화</h3>
+          <p>웹페이지 제작, 코드 수정, 빌드/검증, Git·배포 준비를 전담.</p>
+        </div>
+        <div class="card tomi">
+          <span class="tag role-tomi">토미</span>
+          <h3>조사 · 콘텐츠</h3>
+          <p>자료 조사, 콘텐츠 초안 작성, 리서치 정리를 담당.</p>
+        </div>
+      </div>
+      <p class="small-note">각 프로필은 독립된 메모리·스킬을 가지되, Personal Wiki를 통해 서로의 결과물을 참조한다.</p>
+    </section>
+
+    <!-- 5. Hermes 운영 레이어 -->
+    <section class="slide">
+      <div class="eyebrow">Section 04</div>
+      <h2>Hermes = 운영 레이어</h2>
+      <p class="lead">Hermes는 챗봇이 아니라 아래 요소들을 연결하는 <b>운영 레이어</b>다.</p>
+      <div class="grid cols-4">
+        <div class="card"><h3>인터페이스</h3><p>텔레그램/CLI 등 다중 채널</p></div>
+        <div class="card"><h3>프로필</h3><p>또깡이/또롱이/토미 역할 분리</p></div>
+        <div class="card"><h3>라우팅</h3><p>작업 성격에 맞는 에이전트 배정</p></div>
+        <div class="card"><h3>기억</h3><p>세션 간 지속되는 메모리</p></div>
+        <div class="card"><h3>Skill/MCP</h3><p>재사용 가능한 도구/절차</p></div>
+        <div class="card"><h3>Wiki</h3><p>장기 지식 저장소 연결</p></div>
+        <div class="card"><h3>승인</h3><p>민감 행동 전 확인 절차</p></div>
+        <div class="card"><h3>검증</h3><p>실행 후 결과 확인</p></div>
+      </div>
+    </section>
+
+    <!-- 6. Personal Wiki 공용 기억 -->
+    <section class="slide">
+      <div class="eyebrow">Section 05</div>
+      <h2>Personal Wiki — 공용 기억의 축적</h2>
+      <p class="lead">대화는 흘러가지만, 정리된 지식은 남는다. Wiki는 대화와 장기 지식 사이의 다리다.</p>
+      <div class="diagram">
+        <img src="assets/personal-wiki-memory.svg" alt="Personal Wiki 기억 흐름: 원본 보존, 정리, 프로젝트 맥락, 검색/재사용, Procedure/Skill 승격" width="900" height="220">
+      </div>
+      <div class="flow">
+        <div class="step">원본 보존</div><span class="arrow">→</span>
+        <div class="step">정리</div><span class="arrow">→</span>
+        <div class="step">프로젝트 맥락</div><span class="arrow">→</span>
+        <div class="step">검색/재사용</div><span class="arrow">→</span>
+        <div class="step">Procedure/Skill 승격</div>
+      </div>
+    </section>
+
+    <!-- 7. 멀티에이전트 작업 흐름 -->
+    <section class="slide">
+      <div class="eyebrow">Section 06</div>
+      <h2>멀티에이전트 작업 흐름</h2>
+      <div class="diagram">
+        <img src="assets/agent-routing.svg" alt="사용자 요청이 Hermes 운영 레이어를 거쳐 또깡이/또롱이/토미로 라우팅되는 흐름" width="900" height="320">
+      </div>
+      <p class="small-note">사용자 요청 → Hermes가 성격 판단 → 적합한 프로필로 라우팅 → 결과는 다시 Wiki/기억에 축적</p>
+    </section>
+
+    <!-- 8. Codex·Claude Code와의 관계 -->
+    <section class="slide">
+      <div class="eyebrow">Section 07</div>
+      <h2>Codex · Claude Code와의 관계 — 경쟁이 아닌 역할 분담</h2>
+      <div class="diagram">
+        <img src="assets/hermes-ops-hero.svg" alt="Hermes 운영 본부가 가벼운 실행과 Codex/Claude Code 깊은 코드 작업, 승인/검증을 연결하는 구조" width="900" height="260">
+      </div>
+      <div class="grid cols-2">
+        <div class="card ttorong">
+          <h3>Hermes</h3>
+          <p>운영 본부: 라우팅, 기억, 승인, 기록을 담당. 언제 누구에게 맡길지 결정한다.</p>
+        </div>
+        <div class="card wiki">
+          <h3>Codex / Claude Code</h3>
+          <p>깊은 코드 작업 전문 실행자: 대규모 리팩터링, 복잡한 디버깅 등 집중 실행을 담당.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. 실제 활용 사례 -->
+    <section class="slide">
+      <div class="eyebrow">Section 08</div>
+      <h2>실제 활용 사례</h2>
+      <div class="grid cols-3">
+        <div class="card gom">
+          <span class="tag role-gom">또깡이</span>
+          <h3>LG ThinQ 가정 기기 조회</h3>
+          <p>건조기 등 가전 상태 조회, 기획/운영 관점의 확인 업무.</p>
+        </div>
+        <div class="card ttorong">
+          <span class="tag role-ttorong">또롱이</span>
+          <h3>웹 · 코드 · 빌드 · 검증</h3>
+          <p>페이지 제작, 코드 수정, 빌드 확인, Git/배포 준비까지 전담 처리.</p>
+        </div>
+        <div class="card tomi">
+          <span class="tag role-tomi">토미</span>
+          <h3>조사 · 콘텐츠 제작</h3>
+          <p>자료 조사와 콘텐츠 초안 작성을 통해 의사결정을 지원.</p>
+        </div>
+      </div>
+      <p class="small-note">개인정보/API 키/토큰 등 민감 정보는 어떤 사례에도 노출하지 않는다.</p>
+    </section>
+
+    <!-- 10. 실패·권한·검증·승인 -->
+    <section class="slide">
+      <div class="eyebrow">Section 09</div>
+      <h2>실패와 안전 — 현실적인 한계 그대로 보여주기</h2>
+      <div class="grid cols-2">
+        <div class="card approve">
+          <h3>실제 실패 사례</h3>
+          <ul class="badge-list">
+            <li>카카오톡 접근성 창 0개 — 자동화 접근 불가</li>
+            <li>UI 변경으로 인한 자동화 실패</li>
+            <li>권한/OAuth 미승인 상태에서의 실행 차단</li>
+            <li>본문 비노출 정책으로 인한 정보 제한</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>안전 원칙 3단계</h3>
+          <ul class="badge-list">
+            <li><b>자동 실행</b> — 읽기 / 조회 / 분석</li>
+            <li><b>승인 후 실행</b> — 외부 발송 / 삭제 / 결제 / 권한 변경</li>
+            <li><b>실행 후 검증</b> — 결과 확인 및 보고</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. 확장 로드맵 -->
+    <section class="slide">
+      <div class="eyebrow">Section 10</div>
+      <h2>확장 로드맵</h2>
+      <div class="grid cols-3">
+        <div class="card"><h3>개인 AI COO</h3><p>일상 업무 총괄 관리자 역할 확장</p></div>
+        <div class="card"><h3>멀티에이전트 라우팅 고도화</h3><p>더 정교한 작업 배분 로직</p></div>
+        <div class="card"><h3>Wiki 자동 정리·검증</h3><p>지식 축적의 자동화</p></div>
+        <div class="card"><h3>프로젝트별 작업공간</h3><p>맥락 분리된 워크스페이스</p></div>
+        <div class="card"><h3>AI 사용량 모니터링</h3><p>비용/사용 패턴 가시화</p></div>
+        <div class="card"><h3>능동형 브리핑</h3><p>먼저 알려주는 AI</p></div>
+      </div>
+      <p class="small-note">최종 지향점: Personal AI Operating System</p>
+    </section>
+
+    <!-- 12. 결론 -->
+    <section class="slide">
+      <div class="eyebrow">Section 11 · Closing</div>
+      <h1>결론: <span class="accent">Hermes는 챗봇이 아니라 운영체계다</span></h1>
+      <p class="lead">역할을 나눈 에이전트, 축적되는 기억, 안전한 승인 절차, 깊은 실행을 위한 전문 파트너.<br>
+      이 조합이 개인 AI 운영체계의 다음 단계다.</p>
+      <div class="flow">
+        <span class="tag role-gom">또깡이</span>
+        <span class="tag role-ttorong">또롱이</span>
+        <span class="tag role-tomi">토미</span>
+        <span class="tag role-wiki">Personal Wiki</span>
+        <span class="tag role-approve">승인/검증</span>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="footer-nav">
+    <button id="btn-prev">◀ 이전</button>
+    <div class="progress-track"><div class="progress-bar" id="progress-bar"></div></div>
+    <button id="btn-next">다음 ▶</button>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

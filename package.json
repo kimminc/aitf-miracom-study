@@ -1,0 +1,11 @@
+{
+  "name": "aitf-miracom-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hermes 다음의 단계 — 또깡이·또롱이·토미, Personal Wiki, Codex·Claude Code를 연결해 개인 AI 운영체계 만들기",
+  "scripts": {
+    "build": "node scripts/check.js",
+    "start": "npx serve public -l 5173"
+  },
+  "devDependencies": {}
+}

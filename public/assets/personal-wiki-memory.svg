@@ -1,0 +1,37 @@
+<svg viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
+<style>
+.lbl{font:600 12px sans-serif;fill:#e7ecff;}
+.sub{font:10px sans-serif;fill:#9aa5c9;}
+.box{fill:#111729;stroke-width:1.5;rx:10;}
+.arrow{fill:none;stroke:#34d399;stroke-width:2;marker-end:url(#ah);}
+</style>
+<defs>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+<path d="M0,0 L6,3 L0,6 Z" fill="#34d399"/>
+</marker>
+</defs>
+<rect x="10" y="70" width="150" height="70" class="box" stroke="#34d399" rx="10"/>
+<text x="85" y="100" text-anchor="middle" class="lbl">원본 보존</text>
+<text x="85" y="118" text-anchor="middle" class="sub">대화 원문</text>
+
+<rect x="185" y="70" width="150" height="70" class="box" stroke="#34d399" rx="10"/>
+<text x="260" y="100" text-anchor="middle" class="lbl">정리</text>
+<text x="260" y="118" text-anchor="middle" class="sub">요약 · 구조화</text>
+
+<rect x="360" y="70" width="150" height="70" class="box" stroke="#34d399" rx="10"/>
+<text x="435" y="100" text-anchor="middle" class="lbl">프로젝트 맥락</text>
+<text x="435" y="118" text-anchor="middle" class="sub">노트 연결</text>
+
+<rect x="535" y="70" width="150" height="70" class="box" stroke="#34d399" rx="10"/>
+<text x="610" y="100" text-anchor="middle" class="lbl">검색 · 재사용</text>
+<text x="610" y="118" text-anchor="middle" class="sub">필요 시 재호출</text>
+
+<rect x="710" y="70" width="180" height="70" class="box" stroke="#e8c15a" rx="10"/>
+<text x="800" y="100" text-anchor="middle" class="lbl">Procedure/Skill 승격</text>
+<text x="800" y="118" text-anchor="middle" class="sub">재사용 가능한 절차화</text>
+
+<path d="M160,105 L185,105" class="arrow"/>
+<path d="M335,105 L360,105" class="arrow"/>
+<path d="M510,105 L535,105" class="arrow"/>
+<path d="M685,105 L710,105" class="arrow"/>
+</svg>
