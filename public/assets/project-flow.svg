@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
+  <rect width="900" height="260" fill="#0c0d10"/>
+  <text x="20" y="34" fill="#9498a3" font-family="SF Mono, monospace" font-size="12" letter-spacing="1">ONE PROJECT, FOUR HANDOFFS</text>
+
+  <g font-family="Pretendard, sans-serif">
+    <!-- step boxes -->
+    <g>
+      <rect x="20" y="70" width="180" height="120" fill="none" stroke="#2a2d35"/>
+      <circle cx="38" cy="92" r="4" fill="#d7b463"/>
+      <text x="50" y="96" fill="#d7b463" font-size="12" font-family="SF Mono, monospace">또깡이</text>
+      <text x="38" y="120" fill="#eef0f4" font-size="14" font-weight="600">기획 · 요구정리</text>
+      <text x="38" y="142" fill="#9498a3" font-size="12">목표와 범위를</text>
+      <text x="38" y="160" fill="#9498a3" font-size="12">구조화한다</text>
+    </g>
+
+    <path d="M200 130 L232 130" stroke="#5c606c" stroke-width="1"/>
+    <path d="M226 125 L232 130 L226 135" fill="none" stroke="#5c606c" stroke-width="1"/>
+
+    <g>
+      <rect x="240" y="70" width="180" height="120" fill="none" stroke="#2a2d35"/>
+      <circle cx="258" cy="92" r="4" fill="#b39ddb"/>
+      <text x="270" y="96" fill="#b39ddb" font-size="12" font-family="SF Mono, monospace">토미</text>
+      <text x="258" y="120" fill="#eef0f4" font-size="14" font-weight="600">조사 · 근거수집</text>
+      <text x="258" y="142" fill="#9498a3" font-size="12">자료를 찾고</text>
+      <text x="258" y="160" fill="#9498a3" font-size="12">비교/요약한다</text>
+    </g>
+
+    <path d="M420 130 L452 130" stroke="#5c606c" stroke-width="1"/>
+    <path d="M446 125 L452 130 L446 135" fill="none" stroke="#5c606c" stroke-width="1"/>
+
+    <g>
+      <rect x="460" y="70" width="180" height="120" fill="none" stroke="#2a2d35"/>
+      <circle cx="478" cy="92" r="4" fill="#5ad1c9"/>
+      <text x="490" y="96" fill="#5ad1c9" font-size="12" font-family="SF Mono, monospace">또롱이</text>
+      <text x="478" y="120" fill="#eef0f4" font-size="14" font-weight="600">구현 · 빌드 · 검증</text>
+      <text x="478" y="142" fill="#9498a3" font-size="12">코드를 작성하고</text>
+      <text x="478" y="160" fill="#9498a3" font-size="12">실제로 실행 확인</text>
+    </g>
+
+    <path d="M640 130 L672 130" stroke="#5c606c" stroke-width="1"/>
+    <path d="M666 125 L672 130 L666 135" fill="none" stroke="#5c606c" stroke-width="1"/>
+
+    <g>
+      <rect x="680" y="70" width="200" height="120" fill="none" stroke="#2a2d35"/>
+      <circle cx="698" cy="92" r="4" fill="#7fbf8f"/>
+      <text x="710" y="96" fill="#7fbf8f" font-size="12" font-family="SF Mono, monospace">또깡이 + Wiki</text>
+      <text x="698" y="120" fill="#eef0f4" font-size="14" font-weight="600">통합 · 기록</text>
+      <text x="698" y="142" fill="#9498a3" font-size="12">결과를 통합하고</text>
+      <text x="698" y="160" fill="#9498a3" font-size="12">Wiki에 축적한다</text>
+    </g>
+  </g>
+
+  <text x="20" y="230" fill="#5c606c" font-family="SF Mono, monospace" font-size="11">각 단계는 승인 지점을 거치며, 실패하면 이전 단계로 되돌아간다 — 일방향 파이프라인이 아니다</text>
+</svg>
