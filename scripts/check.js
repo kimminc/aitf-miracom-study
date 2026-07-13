@@ -21,8 +21,8 @@ for (const f of required) {
 const html = fs.readFileSync(path.join(__dirname, '..', 'public/index.html'), 'utf8');
 const sectionCount = (html.match(/class="slide"/g) || []).length;
 console.log('slide sections found:', sectionCount);
-if (sectionCount !== 17) {
-  console.error('EXPECTED 17 slides, found', sectionCount);
+if (sectionCount !== 23) {
+  console.error('EXPECTED 23 slides, found', sectionCount);
   ok = false;
 }
 
